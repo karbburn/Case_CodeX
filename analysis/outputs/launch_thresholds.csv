@@ -1,0 +1,27 @@
+Metric,Value,Unit
+Partner break-even units (surplus = 0),342.26745200660196,partner units / 12 weeks
+Partner break-even weekly pace,28.52228766721683,partner units / week
+Partner break-even Week-4 cumulative,115.0,partner units by end Week 4
+Partner base units,579.7142857142858,partner units / 12 weeks
+Partner base weekly pace,48.30952380952382,partner units / week
+Partner parity vs own 50% fallback - units,239.83740625778603,partner units / 12 weeks
+Partner parity vs own 50% fallback - weekly pace,19.98645052148217,partner units / week
+Partner parity vs own 50% fallback - Week-4 cumulative (exact),79.94580208592868,partner units by end Week 4
+SWITCH THRESHOLD - Week-4 cumulative,79.0,partner units or fewer by end Week 4
+Partner plan surplus at switch threshold,-12459.638218923908,INR
+Own plan break-even replacement units,413.64967741935476,replacement units / 12 weeks
+Own plan break-even replacement share,0.7135405968298381,share of former partner units
+Own break-even replacement units - no Music downside,412.6135483870967,replacement units / 12 weeks
+Rain-normalisation delta,11230.14285714284,INR contribution / 12 weeks
+Music-removal delta,-3932.5714285714203,INR contribution / 12 weeks
+All-event-normalisation delta,7297.57142857142,INR contribution / 12 weeks
+Pilot baseline surplus,22693.0,INR
+Pilot rain-normalised surplus (pilot fixed costs),33923.14285714284,INR
+Pilot all-event-normalised surplus (pilot fixed costs),29990.57142857142,INR
+Launch partner surplus,28883.14285714284,INR
+Launch partner surplus - no Music downside,24950.57142857142,INR
+Launch own surplus - 50% replacement,-12459.63821892392,INR
+Launch own surplus - 100% replacement,16714.29499072358,INR
+"Launch own surplus - 50% replacement, no Music downside",-13807.5788497217,INR
+"Launch own surplus - 100% replacement, no Music downside",13914.12801484231,INR
+Partner advantage over own at 50% replacement,41342.78107606676,INR

@@ -1,0 +1,190 @@
+{
+  "accessed_on": "2026-12-24",
+  "note": "All facts below were retrieved on 2026-12-24. Launch volumes, prices for the cart, budgets, and partner orders are estimates, not observed sales.",
+  "launch_market": {
+    "city": "Ahmedabad, Gujarat",
+    "neighbourhood": "Navrangpura / Sabarmati Riverfront West (west bank)",
+    "spot": "Lower promenade at the Atal Bridge landing, west bank, Navrangpura; Section A of SRFDCL's 940 m lower-promenade EOI, between the Atal Bridge landing and the cruise jetty",
+    "coordinates": {"latitude": 23.0164, "longitude": 72.5756},
+    "coordinates_source": "OpenStreetMap Nominatim, Atal Pedestrian Bridge",
+    "launch_calendar": {
+      "first_evening": "2027-01-07",
+      "last_evening": "2027-03-27",
+      "weeks": 12,
+      "evenings_per_week": 3,
+      "evenings_total": 36,
+      "week_4_end": "2027-01-30",
+      "week_5_start": "2027-02-04",
+      "service_window": "18:00-22:00"
+    }
+  },
+  "demand_and_place": [
+    {
+      "source": "The Hindu",
+      "title": "Ahmedabad's Atal Bridge attracts 77.7 lakh visitors, generates Rs 27 crore revenue",
+      "date": "2025-11-05",
+      "url": "https://www.thehindu.com/news/national/gujarat/ahmedabads-atal-bridge-attracts-777-lakh-visitors-generates-27-crore-revenue/article70240470.ece",
+      "facts": [
+        "The Atal Bridge drew more than 77.71 lakh visitors and generated INR 27.70 crore in revenue since its August 2022 inauguration (SRFDCL data).",
+        "Between April and October 2025, it received 8.51 lakh visitors and collected INR 4.82 crore.",
+        "The bridge cost INR 74 crore and is described as one of the city's most visited attractions."
+      ]
+    },
+    {
+      "source": "The Indian Express",
+      "title": "Over 77.71 lakh visited Atal bridge in 3 years, generating Rs 27.7 crore - 37% of project cost",
+      "date": "2025-11-04",
+      "url": "https://indianexpress.com/article/cities/ahmedabad/atal-bridge-ticket-sales-revenue-generating-project-cost-10345854/",
+      "facts": [
+        "SRFDCL counted 77,71,269 visitors between 31 August 2022 and October 2025.",
+        "Revenue of INR 27.70 crore was over 37% of the INR 74 crore project cost."
+      ]
+    },
+    {
+      "source": "Ahmedabad Mirror",
+      "title": "Now, stay at Atal Bridge, Flower Park till midnight",
+      "date": "2026-05-24",
+      "url": "https://www.ahmedabadmirror.com/now-stay-at-atal-bridge-and-flower-park-till-midnight/81914155.html",
+      "facts": [
+        "SRFDCL extended timings of Atal Bridge, Flower Park and Moon Trail Park during the summer vacation, effective 25 May 2026.",
+        "Gardens are open till 11 pm; ticket booking can be done till 11 pm and visitors can stay till 12 am.",
+        "Our 6-10 pm service window fits inside both the normal and extended closing times; no midnight revenue is assumed."
+      ]
+    },
+    {
+      "source": "Gujarat Samachar (English)",
+      "title": "Ahmedabad Flower Show Tickets Hiked By Rs 20; Atal Bridge Entry Now Compulsory With Ticket",
+      "date": "2026-11-25",
+      "url": "https://english.gujaratsamachar.com/news/ahmedabad/ahmedabad-flower-show-tickets-hiked-by-rs-20-atal-bridge-entry-now-compulsory-with-ticket-99061425471",
+      "facts": [
+        "The 2027 International Flower Show runs at Sabarmati Riverfront from 1 to 18 January 2027, with an estimated expenditure of about INR 25 crore.",
+        "About 60 flower sculptures, three large nurseries and 10 food stalls are planned.",
+        "Entry is INR 100 on weekdays and INR 120 on weekends; Atal Bridge access is bundled into the Flower Show ticket.",
+        "Two of the 12 launch weeks (Weeks 1 and 2) overlap the Flower Show; no extra sales uplift is built into the base forecast."
+      ]
+    },
+    {
+      "source": "Times of India",
+      "title": "Lights, games, action! 940-m stretch Sabarmati promenade set to become family fun zone with hologram shows, live performances and sports hubs",
+      "date": "2026-11-05",
+      "url": "https://timesofindia.indiatimes.com/city/ahmedabad/lights-games-action-940-m-stretch-sabarmati-promenade-set-to-become-family-fun-zone-with-hologram-shows-live-performances-and-sports-hubs/articleshow/135550129.cms",
+      "facts": [
+        "SRFDCL invited an expression of interest to appoint a master agency to plan, programme and operate a 940 m west-bank stretch between Sardar Patel Bridge and Atal Bridge.",
+        "The zone is proposed to stay open from morning until midnight; Section A covers a 515 m stretch from the Atal Bridge landing to the cruise jetty.",
+        "Planned features include wall-and-ground projection mapping, 3D holograms, foosball, snooker, basketball shooting, live performances, and weekend music/garba.",
+        "Programmed activity is an upside, not a base-case assumption: the EOI process is not yet an operating event calendar."
+      ]
+    },
+    {
+      "source": "SRFDCL",
+      "title": "Expression of Interest: Selection of Master Agency to Plan, Program and Activate the lower promenade area between Sardar Bridge and Atal Bridge of Sabarmati Riverfront West",
+      "url": "https://www.sabarmatiriverfront.com/selection-master-agency.html",
+      "local_copy": "eoi-for-empanelment-agencies-activation-lower-promanede.pdf",
+      "facts": [
+        "EOI timelines: pre-bid queries 17 November 2026, responses 23 November 2026, final receipt of EOI 30 November 2026 (hard copy).",
+        "The ~940 m stretch is split into Section A (~515 m x 9 m, linear promenade along the retaining wall from the Atal Bridge landing / MyBYK stand to the cruise jetty), Section B (~295 m x 40 m plaza) and Section C (~130 m x 30 m).",
+        "Section A is programmed for projection mapping on the wall from 7:30 to 11:30 pm.",
+        "Requirements include City Games Night on at least three evenings a week, weekend music events, daily operating hours from morning till midnight, at least 10% free programming days and at least 15% local artists.",
+        "The project is expected to run for two years; demountable/removable installations within 24-36 hours of a flood notice are required."
+      ]
+    }
+  ],
+  "weather": {
+    "finding": "Ahmedabad's January-March is the dry season, so the three Rain Saturdays observed in the pilot are treated as ordinary Saturdays in the launch forecast.",
+    "source": "Japan Meteorological Agency, World Climate Normals, Ahmadabad station 42647",
+    "url": "https://ds.data.jma.go.jp/gmd/tcc/tcc/products/climate/normal/parts/NrmMonth_e.php?stn=42647",
+    "monthly_normal_precipitation_mm": {"January": 1.1, "February": 0.9, "March": 1.0},
+    "monthly_normal_precipitation_mm_other": {"June": 79.3, "July": 321.3, "August": 236.9, "September": 122.6},
+    "label": "Observed long-run climate normals; local seasonal inference"
+  },
+  "competition": {
+    "access_method": "Swiggy public restaurant search API, using latitude 23.0164 and longitude 72.5756; outlet pages opened to confirm URLs. Prices in INR, observed 2026-12-24.",
+    "outlets": [
+      {
+        "name": "Wagh Bakri Tea Lounge",
+        "area": "Navrangpura",
+        "distance_from_spot_km": 2.1,
+        "distance_note": "Swiggy last-mile travel distance from the spot coordinates",
+        "swiggy_id": "274015",
+        "url": "https://www.swiggy.com/restaurants/wagh-bakri-tea-lounge-navrangpura-navrangpura-2-274015",
+        "observed_items": [
+          {"item": "Cold coffee / Frappe", "price_inr": 285, "note": "350 ml; anchor comparison"},
+          {"item": "Filter Coffee", "price_inr": 199},
+          {"item": "Classic walnut brownie", "price_inr": 184},
+          {"item": "Maska Bun", "price_inr": 129},
+          {"item": "Poha", "price_inr": 145}
+        ]
+      },
+      {
+        "name": "Udupi Shree Darshini Restaurant",
+        "area": "Ellis Bridge",
+        "distance_from_spot_km": 0.9,
+        "swiggy_id": "63469",
+        "url": "https://www.swiggy.com/restaurants/udupi-shree-darshini-restaurant-ellis-bridge-navrangpura-63469",
+        "observed_items": [
+          {"item": "Coffee", "price_inr": 70},
+          {"item": "Cold Coffee", "price_inr": 160}
+        ]
+      },
+      {
+        "name": "Starbucks Coffee",
+        "area": "Ellis Bridge",
+        "distance_from_spot_km": 2.8,
+        "swiggy_id": "762592",
+        "url": "https://www.swiggy.com/restaurants/starbucks-coffee-ellisbridge-navrangpura-762592",
+        "observed_items": [
+          {"item": "Cold coffee", "price_inr": 330},
+          {"item": "Filter Coffee", "price_inr": 295}
+        ]
+      }
+    ],
+    "our_direct_prices_inr": {
+      "Cold_coffee": 139,
+      "Brownie_set": 209,
+      "Filter_coffee": 89,
+      "Sandwich_set": 189,
+      "Poha_set": 149,
+      "Bun_maska_set": 109,
+      "Lime_soda": 79,
+      "Chai": 59
+    },
+    "price_gaps": {
+      "cold_coffee_vs_wagh_bakri_pct_lower": "51.2%",
+      "cold_coffee_vs_starbucks_pct_lower": "57.9%",
+      "brownie_set_premium_vs_wagh_bakri_cold_coffee_inr": 25,
+      "filter_coffee_vs_udupi_inr": 19
+    }
+  },
+  "partner": {
+    "name": "SAAG (South Asian Association for Gastronomy)",
+    "status": "Proposed partner; no signed agreement and no guaranteed orders",
+    "evidence": {
+      "source": "The Indian Express",
+      "title": "'Food For Thought Fest': International food fest from November 13-16",
+      "date": "2025-11-05",
+      "url": "https://indianexpress.com/article/cities/ahmedabad/food-for-thought-fest-international-food-fest-from-november-13-16-10348146/",
+      "facts": [
+        "The Ahmedabad Municipal Corporation, in association with SAAG (South Asian Association for Gastronomy), organised Food For Thought Fest from 13 to 16 November 2025 at the Sabarmati Riverfront Event Centre.",
+        "The festival included a Coffee Pavilion with live coffee roasting, brewing and workshops, alongside a Luxury Pavilion and a Spiritual Pavilion."
+      ]
+    },
+    "why_participate": [
+      "SAAG's coffee programming is adjacent to River Steps' premium partner offer: Cold_coffee at INR 184 and Brownie_set at INR 254.",
+      "SAAG already works with AMC/SRFDCL at Sabarmati Riverfront and can use a low-risk, no-guarantee cart to extend its coffee pavilion into a recurring Thu-Sat riverfront evening offer during the Flower Show and dry-season window.",
+      "The cart provides SAAG a local, low-fixed-cost add-on for member and event audiences without committing to footfall or inventory."
+    ],
+    "order_estimate": {
+      "pilot_partner_run_rate_units_12w": 539,
+      "rain_normalised_partner_units_12w": 579.71,
+      "rain_normalised_partner_units_per_week": 48.31,
+      "rain_normalised_partner_units_per_evening": 16.10,
+      "pilot_partner_bills": 370,
+      "pilot_partner_units_per_bill": 1.457,
+      "estimated_partner_bills_12w_at_pilot_rate": 398,
+      "label": "Estimate; assumes SAAG delivers the pilot partner run-rate, not guaranteed sales"
+    }
+  },
+  "our_menu_from_case": {
+    "note": "Prices and base costs are the case data in Menu.csv. Direct prices apply to all direct sales; partner terms apply to Cold_coffee and Brownie_set sold through the partner. Launch budgets and partner volumes are estimates."
+  }
+}

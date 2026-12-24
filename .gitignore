@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Deck render scratch
+analysis/assets/_render/
+deck/_render/
+~$*.pptx
+~$*.pdf

@@ -1,0 +1,23 @@
+Test,Site,Metric,Value
+Pilot baseline surplus,Reading Room,INR,20660.0
+Event normalised surplus,Reading Room,INR,14737.333333333314
+Direct-only surplus,Reading Room,INR,-47082.0
+Partner-only surplus,Reading Room,INR,-64998.0
+Pilot baseline surplus,Office Court,INR,20950.0
+Event normalised surplus,Office Court,INR,18754.79999999999
+Direct-only surplus,Office Court,INR,-44025.0
+Partner-only surplus,Office Court,INR,-74765.0
+Pilot baseline surplus,River Steps,INR,22693.0
+Event normalised surplus,River Steps,INR,29990.57142857142
+Direct-only surplus,River Steps,INR,-41753.0
+Partner-only surplus,River Steps,INR,-78914.0
+Leave-one-week-out wins,Reading Room,weeks out of 12,2.0
+Leave-one-week-out wins,Office Court,weeks out of 12,2.0
+Leave-one-week-out wins,River Steps,weeks out of 12,8.0
+Office Court lose 25% of Partner_A units,Office Court,INR,12089.772727272728
+Office Court lose 50% of Partner_A units,Office Court,INR,3229.545454545456
+Office Court lose 100% of Partner_A units,Office Court,INR,-14490.909090909088
+River Steps rain fix delta,River Steps,INR,11230.142857142855
+River Steps music removal delta,River Steps,INR,-3932.5714285714294
+River Steps rain evenings,River Steps,count,3.0
+River Steps music evenings,River Steps,count,2.0

@@ -1,0 +1,7 @@
+Scenario,Units_basis,Partner_units,Partner_net_per_unit,Direct_base,Own_replacement_units,Contribution,Fixed,Surplus
+Partner base,Rain-normalised pilot run-rate (36 evenings),579.7142857142858,121.64046328240512,106766.42857142858,,177283.14285714284,148400,28883.14285714284
+Partner downside - no Music uplift,All-event-normalised pilot run-rate,550.8571428571429,120.68438796680498,106870.71428571429,,173350.57142857142,148400,24950.57142857142
+Own - 50% replacement,Direct base + replacement of half of former partner units,0.0,,106766.42857142858,289.8571428571429,135940.3617810761,148400,-12459.63821892392
+Own - 100% replacement,Direct base + replacement of all former partner units,0.0,,106766.42857142858,579.7142857142858,165114.29499072357,148400,16714.29499072358
+"Own downside - 50% replacement, no Music uplift",All-event-normalised direct base + half replacement,0.0,,106870.71428571429,275.42857142857144,134592.4211502783,148400,-13807.5788497217
+"Own downside - 100% replacement, no Music uplift",All-event-normalised direct base + full replacement,0.0,,106870.71428571429,550.8571428571429,162314.1280148423,148400,13914.12801484231

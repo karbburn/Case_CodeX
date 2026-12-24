@@ -1,0 +1,13 @@
+Input,Value,Source
+Venue fee,74000.0,Case brief
+Operations,50400.0,Case brief
+Partner fee,12000.0,Case brief - River Steps
+Partner marketing budget,12000.0,Estimate
+Own marketing budget,24000.0,Estimate
+Premium preparation cost per portion,17.0,Case brief - applied in pilot run-rate
+Fixed cap,150000.0,Case brief
+Direct margin on replacement mix (INR/unit),100.64935064935065,"Pilot partner mix: 180 Cold_coffee, 359 Brownie_set at direct prices"
+Partner units - rain-normalised,579.7142857142858,Pilot dry-season normalisation
+Direct contribution - rain-normalised,106766.42857142858,Pilot dry-season normalisation
+Partner net contribution - rain-normalised,70516.71428571429,Pilot dry-season normalisation
+Partner net per unit - rain-normalised,121.64046328240512,Pilot dry-season normalisation
