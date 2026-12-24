@@ -15,3 +15,7 @@ analysis/assets/_render/
 deck/_render/
 ~$*.pptx
 ~$*.pdf
+
+# Case competition input files (not redistributed)
+CODEX2026/
+
